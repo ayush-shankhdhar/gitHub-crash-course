@@ -7,3 +7,11 @@ function check(num) {
 }
 
 console.log(check(5));
+
+
+
+function reverse(str) {
+    return str.split("").reverse().join("");
+}
+
+console.log(reverse("hello"));
